@@ -1,0 +1,61 @@
+name: Render Malpasset Dam remaining frames (2K)
+on:
+  workflow_dispatch:
+jobs:
+  render:
+    name: range ${{ matrix.name }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        include:
+          - { name: "832-849", start: 832, end: 849 }
+          - { name: "880-979", start: 880, end: 979 }
+          - { name: "980-1079", start: 980, end: 1079 }
+          - { name: "1080-1179", start: 1080, end: 1179 }
+          - { name: "1180-1279", start: 1180, end: 1279 }
+          - { name: "1280-1379", start: 1280, end: 1379 }
+          - { name: "1380-1479", start: 1380, end: 1479 }
+          - { name: "1480-1579", start: 1480, end: 1579 }
+          - { name: "1580-1679", start: 1580, end: 1679 }
+          - { name: "1680-1779", start: 1680, end: 1779 }
+          - { name: "1780-1879", start: 1780, end: 1879 }
+          - { name: "1880-1986", start: 1880, end: 1986 }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: npm
+          cache-dependency-path: remotion/package-lock.json
+      - name: Install dependencies
+        working-directory: remotion
+        run: npm ci
+      - name: Install Chrome Headless Shell
+        working-directory: remotion
+        run: |
+          npx remotion browser ensure
+          BIN=$(find ~/.cache/remotion -name chrome-headless-shell -type f 2>/dev/null | head -1 || true)
+          if [ -n "$BIN" ]; then echo "CHROME_BIN=$BIN" >> "$GITHUB_ENV"; echo "chrome: $BIN"; fi
+      - name: Render frames (env mode, jpeg)
+        working-directory: remotion
+        env:
+          CHUNK_START: ${{ matrix.start }}
+          CHUNK_END: ${{ matrix.end }}
+          SCALE: "1.3333"
+        run: node scripts/render-frames.mjs
+      - name: Verify frame count
+        working-directory: remotion
+        run: |
+          for f in out/frames/*.png; do [ -e "$f" ] && mv "$f" "${f%.png}.jpeg"; done
+          GOT=$(ls out/frames/*.jpeg | wc -l | tr -dc '0-9')
+          echo "frames=$GOT"
+          test "$GOT" = "$(( ${{ matrix.end }} - ${{ matrix.start }} + 1 ))"
+      - name: Upload frames
+        uses: actions/upload-artifact@v4
+        with:
+          name: frames-${{ matrix.name }}
+          path: remotion/out/frames/
+          retention-days: 7
