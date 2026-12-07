@@ -1,0 +1,11 @@
+{
+ "duration_s": 66.239,
+ "flash": [192, 196],
+ "fps": 30,
+ "note": "1 hook arch dam golden, 2 valley setting, 3 thin arch pressure, 4 fault foundation, 5 rain reservoir snap, 6 wave empty valley to Frejus rooftops, 7 memorial wreath sober, 8 bookend analogy, 9 ruins memorial golden",
+ "shots": [
+  {"id":1,"a":0,"b":192},{"id":2,"a":192,"b":359},{"id":3,"a":359,"b":618},
+  {"id":4,"a":618,"b":799},{"id":5,"a":799,"b":1025},{"id":6,"a":1025,"b":1237},
+  {"id":7,"a":1237,"b":1496},{"id":8,"a":1496,"b":1663},{"id":9,"a":1663,"b":1987}
+ ]
+}

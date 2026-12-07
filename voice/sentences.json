@@ -1,0 +1,154 @@
+{
+ "full_duration": 66.239,
+ "sentence_sum_raw": 74.308084,
+ "scale": 0.891410415049862,
+ "sentences": [
+  {
+   "sentence": "On a December night in nineteen fifty-nine, a thin concrete arch above Frejus gave way, and its reservoir became a wall of water.",
+   "start": 0.0,
+   "end": 6.407,
+   "duration": 6.407,
+   "words": 23
+  },
+  {
+   "sentence": "The Malpasset Dam stood on the Reyran River in southern France, storing water for farms, homes and Riviera resorts.",
+   "start": 6.407,
+   "end": 11.968,
+   "duration": 5.562,
+   "words": 19
+  },
+  {
+   "sentence": "It was sixty-six metres high, yet only one and a half metres thick at the top.",
+   "start": 11.968,
+   "end": 15.839,
+   "duration": 3.871,
+   "words": 16
+  },
+  {
+   "sentence": "That was deliberate.",
+   "start": 15.839,
+   "end": 17.413,
+   "duration": 1.573,
+   "words": 3
+  },
+  {
+   "sentence": "An arch dam pushes the water's force sideways, into the valley walls.",
+   "start": 17.413,
+   "end": 20.597,
+   "duration": 3.184,
+   "words": 12
+  },
+  {
+   "sentence": "So the rock was part of the structure.",
+   "start": 20.597,
+   "end": 22.619,
+   "duration": 2.022,
+   "words": 8
+  },
+  {
+   "sentence": "But investigations had missed a fault in that foundation, where water pressure could gather unseen.",
+   "start": 22.619,
+   "end": 26.649,
+   "duration": 4.03,
+   "words": 15
+  },
+  {
+   "sentence": "Heavy rain then filled the reservoir almost to the spillway.",
+   "start": 26.649,
+   "end": 29.49,
+   "duration": 2.841,
+   "words": 10
+  },
+  {
+   "sentence": "At thirteen minutes past nine on the second of December, a wedge of rock shifted, and the arch shattered.",
+   "start": 29.49,
+   "end": 34.18,
+   "duration": 4.69,
+   "words": 19
+  },
+  {
+   "sentence": "A wave about forty metres high raced down the valley at seventy kilometres an hour.",
+   "start": 34.18,
+   "end": 37.945,
+   "duration": 3.766,
+   "words": 15
+  },
+  {
+   "sentence": "In around twenty minutes, still three metres high, it reached Frejus.",
+   "start": 37.945,
+   "end": 41.236,
+   "duration": 3.29,
+   "words": 11
+  },
+  {
+   "sentence": "Four hundred and twenty-three people died.",
+   "start": 41.236,
+   "end": 43.205,
+   "duration": 1.969,
+   "words": 6
+  },
+  {
+   "sentence": "There is no lighter way to tell that part.",
+   "start": 43.205,
+   "end": 45.491,
+   "duration": 2.286,
+   "words": 9
+  },
+  {
+   "sentence": "Later studies cleared the concrete design.",
+   "start": 45.491,
+   "end": 47.778,
+   "duration": 2.286,
+   "words": 6
+  },
+  {
+   "sentence": "The ground beneath it had not been understood.",
+   "start": 47.778,
+   "end": 49.853,
+   "duration": 2.075,
+   "words": 8
+  },
+  {
+   "sentence": "An arch is like books leaning on two bookends.",
+   "start": 49.853,
+   "end": 52.192,
+   "duration": 2.339,
+   "words": 9
+  },
+  {
+   "sentence": "If one bookend slides, even the strongest book cannot hold the row.",
+   "start": 52.192,
+   "end": 55.429,
+   "duration": 3.237,
+   "words": 12
+  },
+  {
+   "sentence": "The dam was never rebuilt.",
+   "start": 55.429,
+   "end": 57.214,
+   "duration": 1.785,
+   "words": 5
+  },
+  {
+   "sentence": "Its broken remains stand as a memorial, and a warning that geology is not a detail beneath engineering.",
+   "start": 57.214,
+   "end": 62.221,
+   "duration": 5.007,
+   "words": 18
+  },
+  {
+   "sentence": "The arch trusted the valley walls.",
+   "start": 62.221,
+   "end": 64.137,
+   "duration": 1.917,
+   "words": 6
+  },
+  {
+   "sentence": "One of those walls was already broken.",
+   "start": 64.137,
+   "end": 66.239,
+   "duration": 2.102,
+   "words": 7
+  }
+ ]
+}
